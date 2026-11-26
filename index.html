@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Facility | Guide Archive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="view cover active" id="cover">
+  <div class="cover-card">
+    <header class="cover-top">
+      <logo>R</logo>
+      <div>
+        <div class="brand-name">RESEARCH FACILITY</div>
+        <div class="brand-sub">FACILITY GUIDE · ARCHIVE</div>
+      </div>
+    </header>
+
+    <main class="cover-content">
+      <div class="kicker">FACILITY INFORMATION</div>
+      <h1>[ 연구소 정식 명칭 ]</h1>
+      <div class="cover-subtitle">연구 시설 안내책자</div>
+
+      <div class="cover-rule"></div>
+
+      <p class="intro">
+        본 안내책자는 연구소의 시설 및 구역 정보를 확인하기 위한 디지털 안내 시스템입니다.<br>
+        시설을 선택하고 구역별 안내를 열람할 수 있습니다.
+      </p>
+
+      <button class="enter-btn" id="enterBtn">
+        안내책자 살펴보기
+        <span aria-hidden="true">→</span>
+      </button>
+    </main>
+
+    <footer class="cover-bottom">
+      <span>FACILITY NAVIGATION SYSTEM</span>
+      <span>ARCHIVED DOCUMENT</span>
+    </footer>
+  </div>
+</section>
+
+<section class="view map-view" id="mapView">
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">R</div>
+      <div>
+        <div class="brand-name-small">RESEARCH FACILITY</div>
+        <div class="brand-sub-small">NAVIGATION SYSTEM · ARCHIVE</div>
+      </div>
+    </div>
+
+    <div class="top-meta">
+      <span class="hide-mobile">FACILITY DIRECTORY</span>
+      <span>
+        <span class="dot"></span>
+        ARCHIVED SYSTEM
+      </span>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="nav-label">FACILITY LIST</div>
+
+      <button class="facility-btn active" data-facility="본관">
+        본관
+      </button>
+
+      <button class="facility-btn" data-facility="정원">
+        정원
+      </button>
+
+      <button class="facility-btn" data-facility="기숙사">
+        기숙사
+      </button>
+
+      <div class="side-foot">
+        FACILITY STATUS<br>
+        <strong>DECOMMISSIONED</strong><br>
+        Navigation archive
+      </div>
+    </aside>
+
+    <main class="center">
+      <div class="breadcrumb">
+        ARCHIVE / FACILITY / MAP
+      </div>
+
+      <div class="map-head">
+        <div>
+          <h2 id="facilityTitle">본관</h2>
+          <p>시설 지도 및 구역 탐색</p>
+        </div>
+
+        <span class="map-status">
+          MAP DATA · PENDING
+        </span>
+      </div>
+
+      <div class="map-frame">
+        <div class="map-empty">
+          <div class="empty-icon">⌖</div>
+
+          <h3>지도 데이터가 등록되지 않았습니다</h3>
+
+          <p>
+            시설의 지도 배치가 확정되면 이 영역에서
+            구역별 탐색 기능이 활성화됩니다.
+          </p>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>RESEARCH FACILITY · NAVIGATION ARCHIVE</span>
+        <span>INTERFACE PREVIEW</span>
+      </footer>
+    </main>
+
+    <aside class="right-panel">
+
+      <div>
+        <div class="panel-label">ROOM PREVIEW</div>
+
+        <div class="preview-box">
+          <div>
+            <div class="placeholder-symbol">□</div>
+            <div>대상이 선택한 방</div>
+          </div>
+        </div>
+
+        <div class="detail-title">
+          방 이름에 대한 정보
+        </div>
+
+        <div class="detail-text">
+          방을 선택하면 해당 공간에 대한 안내가 표시됩니다.
+        </div>
+
+        <div class="detail-title">
+          기타 안내
+        </div>
+
+        <div class="detail-text">
+          추가 설명 및 관련 자료가 이곳에 표시됩니다.
+        </div>
+      </div>
+
+      <div>
+        <div class="panel-label">SYSTEM OVERVIEW</div>
+
+        <div class="info-line">
+          <span>Facility status</span>
+          <strong>ARCHIVED</strong>
+        </div>
+
+        <div class="info-line">
+          <span>Map data</span>
+          <strong>PENDING</strong>
+        </div>
+
+        <div class="info-line">
+          <span>Access method</span>
+          <strong>PASSWORD</strong>
+        </div>
+
+        <div class="info-line">
+          <span>Selected area</span>
+          <strong>NONE</strong>
+        </div>
+
+        <div class="password-area">
+          <div class="password-label">
+            PASSWORD INPUT
+          </div>
+
+          <div class="password-row">
+            <input
+              id="passwordInput"
+              type="password"
+              placeholder="패스워드 입력"
+              autocomplete="off"
+            >
+
+            <button id="submitPassword">
+              확인
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
